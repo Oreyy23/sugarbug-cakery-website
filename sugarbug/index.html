@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SugarBug Cakery — Bespoke Celebration Cakes</title>
+  <meta name="description" content="Specialising in Bespoke Celebration Cakes and Baked Goods. Birthday Cakes, Baby Shower Cakes and Wedding Cakes. Springs, Gauteng." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__bug">🐞</span>
+      <span class="nav__name">SugarBug<br><em>Cakery</em></span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#specialties">Specialties</a></li>
+      <li><a href="#contact" class="nav__cta">Order Now</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav__mobile" id="mobileMenu">
+    <ul>
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+      <li><a href="#specialties" onclick="closeMenu()">Specialties</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Order Now</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg">
+      <div class="hero__img hero__img--1" style="background-image:url('images/birthday-macarons.jpg')"></div>
+      <div class="hero__img hero__img--2" style="background-image:url('images/mermaid-cake.jpg')"></div>
+      <div class="hero__img hero__img--3" style="background-image:url('images/teddy-bear.jpg')"></div>
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Cakes by Juanita</p>
+      <h1 class="hero__title">
+        Bespoke Cakes<br>
+        <em>Made with Love</em>
+      </h1>
+      <p class="hero__sub">Every celebration deserves a cake as unique as the moment.</p>
+      <div class="hero__actions">
+        <a href="#gallery" class="btn btn--primary">View Our Work</a>
+        <a href="#contact" class="btn btn--ghost">Place an Order</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about__deco"></div>
+    <div class="container about__grid">
+      <div class="about__image-stack">
+        <div class="about__img about__img--back" style="background-image:url('images/farm-cake.jpg')"></div>
+        <div class="about__img about__img--front" style="background-image:url('images/safari-cake.jpg')"></div>
+        <div class="about__badge">
+          <span>🐞</span>
+          <strong>Cakes by Juanita</strong>
+        </div>
+      </div>
+      <div class="about__text">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Where Sugar Meets <em>Artistry</em></h2>
+        <p>At SugarBug Cakery, every cake begins with a conversation. We take the time to understand your vision, the occasion, and the person you're celebrating — then we craft something extraordinary that captures it all.</p>
+        <p>Based in Springs, Gauteng, Juanita and her team specialise in fully bespoke celebration cakes that are as delicious as they are beautiful. From fondant masterpieces to elegant buttercream creations, no two cakes are ever alike.</p>
+        <div class="about__stats">
+          <div class="about__stat">
+            <strong>64+</strong>
+            <span>Creations</span>
+          </div>
+          <div class="about__stat">
+            <strong>100%</strong>
+            <span>Bespoke</span>
+          </div>
+          <div class="about__stat">
+            <strong>♥</strong>
+            <span>Made with Love</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn--primary">Get a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <span class="section-label">Portfolio</span>
+      <h2 class="section-title">Our <em>Creations</em></h2>
+      <p class="section-sub">Each cake is a one-of-a-kind masterpiece, crafted to bring your vision to life.</p>
+    </div>
+
+    <div class="gallery__filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="birthday">Birthday</button>
+      <button class="filter-btn" data-filter="kids">Kids</button>
+      <button class="filter-btn" data-filter="themed">Themed</button>
+      <button class="filter-btn" data-filter="elegant">Elegant</button>
+    </div>
+
+    <div class="gallery__grid">
+
+      <div class="gallery__item" data-cat="elegant birthday" data-title="Macaron Birthday Cake" data-desc="Dreamy lavender buttercream with gold leaf accents and French macarons">
+        <div class="gallery__img" style="background-image:url('images/birthday-macarons.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Macaron Birthday</h3>
+          <p>Lavender & Gold</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="birthday themed" data-title="Beer Mug Birthday Cookies" data-desc="Custom royal icing sugar cookies for a 26th birthday">
+        <div class="gallery__img" style="background-image:url('images/birthday-cookies.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Birthday Cookie Set</h3>
+          <p>26th Beer Theme</p>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--tall" data-cat="kids themed" data-title="Spider-Man Cake" data-desc="Into the Spider-Verse themed birthday cake for Hlelo">
+        <div class="gallery__img" style="background-image:url('images/spiderman-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Spider-Man</h3>
+          <p>Into the Spider-Verse</p>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--tall" data-cat="kids" data-title="Farm Animal Cake" data-desc="Adorable multi-tier farm themed cake for Mabutho">
+        <div class="gallery__img" style="background-image:url('images/farm-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Farm Animals</h3>
+          <p>Multi-tier Wonder</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="kids themed" data-title="Minnie Mouse Cake" data-desc="Fondant Minnie Mouse cake for Kananelo's birthday">
+        <div class="gallery__img" style="background-image:url('images/minnie-mouse.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Minnie Mouse</h3>
+          <p>For Kananelo</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="kids themed" data-title="LEGO Head Cake" data-desc="Full fondant LEGO minifigure head with colorful brick details">
+        <div class="gallery__img" style="background-image:url('images/lego-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>LEGO Minifigure</h3>
+          <p>Fondant Masterpiece</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="kids themed" data-title="Fortnite Cake" data-desc="Hand-sculpted Fortnite character topper on a sleek fondant base">
+        <div class="gallery__img" style="background-image:url('images/fortnite-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Fortnite</h3>
+          <p>Hand-Sculpted Topper</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="elegant kids" data-title="Safari Baby Animals" data-desc="Adorable lion, giraffe & elephant toppers for Melokuhle Ben">
+        <div class="gallery__img" style="background-image:url('images/safari-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Safari Baby Animals</h3>
+          <p>Melokuhle Ben</p>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--wide" data-cat="elegant themed" data-title="KTM Wedding Cake" data-desc="Unique wedding cake with custom figurines and a KTM motorbike model">
+        <div class="gallery__img" style="background-image:url('images/ktm-wedding.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>KTM Wedding</h3>
+          <p>Ride Into Forever</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="elegant kids" data-title="Teddy Bear Birthday" data-desc="Whimsical two-tier teddy bear cake for Aleeyah's 3rd birthday">
+        <div class="gallery__img" style="background-image:url('images/teddy-bear.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Teddy Bear</h3>
+          <p>Aleeyah's 3rd</p>
+        </div>
+      </div>
+
+      <div class="gallery__item gallery__item--tall" data-cat="elegant themed" data-title="Mermaid Drip Cake" data-desc="Stunning ocean-inspired drip cake in teal and purple">
+        <div class="gallery__img" style="background-image:url('images/mermaid-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Mermaid Dream</h3>
+          <p>Under the Sea</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="kids themed" data-title="Roblox Cake" data-desc="Fondant Roblox birthday cake for Omphile's 10th birthday">
+        <div class="gallery__img" style="background-image:url('images/roblox-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Roblox</h3>
+          <p>Omphile's 10th</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="birthday kids" data-title="Dinosaur Birthday" data-desc="Playful dino cake with blue meringue kisses for Ruben's 4th">
+        <div class="gallery__img" style="background-image:url('images/dino-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Dino Party</h3>
+          <p>Ruben's 4th</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="themed birthday" data-title="Superman Super Dad" data-desc="Dark and bold Superman cake with Ferrero Rocher topping">
+        <div class="gallery__img" style="background-image:url('images/superman-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Super Dad</h3>
+          <p>Superman Theme</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="kids themed" data-title="Fast & Furious Cake" data-desc="Two-tier Fast & Furious birthday cake for Mfanafuthi's 13th">
+        <div class="gallery__img" style="background-image:url('images/fast-furious.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Fast & Furious</h3>
+          <p>Mfanafuthi's 13th</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="kids themed" data-title="Hot Wheels Cake" data-desc="Vibrant Hot Wheels themed cake for Zhane's birthday">
+        <div class="gallery__img" style="background-image:url('images/hot-wheels.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Hot Wheels</h3>
+          <p>Zhane's Birthday</p>
+        </div>
+      </div>
+
+      <div class="gallery__item" data-cat="kids birthday" data-title="Airplane Adventure" data-desc="Sky-blue fondant cake with pilot boy — Ruben's 1st birthday">
+        <div class="gallery__img" style="background-image:url('images/airplane-cake.jpg')"></div>
+        <div class="gallery__hover">
+          <h3>Up, Up & Away</h3>
+          <p>Ruben's 1st Birthday</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lbClose">✕</button>
+    <button class="lightbox__prev" id="lbPrev">‹</button>
+    <button class="lightbox__next" id="lbNext">›</button>
+    <div class="lightbox__content">
+      <div class="lightbox__img" id="lbImg"></div>
+      <div class="lightbox__info">
+        <h3 id="lbTitle"></h3>
+        <p id="lbDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SPECIALTIES -->
+  <section class="specialties" id="specialties">
+    <div class="container">
+      <span class="section-label">What We Make</span>
+      <h2 class="section-title">Our <em>Specialties</em></h2>
+      <div class="specialties__grid">
+
+        <div class="specialty-card">
+          <div class="specialty-card__icon">🎂</div>
+          <h3>Birthday Cakes</h3>
+          <p>From elegant adult cakes to fun, character-themed children's cakes — every birthday deserves something unforgettable.</p>
+        </div>
+
+        <div class="specialty-card">
+          <div class="specialty-card__icon">🍼</div>
+          <h3>Baby Shower Cakes</h3>
+          <p>Sweet, soft, and magical. Whether it's a safari theme or delicate florals, we create the perfect centrepiece for your celebration.</p>
+        </div>
+
+        <div class="specialty-card">
+          <div class="specialty-card__icon">💍</div>
+          <h3>Wedding Cakes</h3>
+          <p>Bespoke wedding cakes designed to reflect your love story. Timeless elegance meets stunning craftsmanship.</p>
+        </div>
+
+        <div class="specialty-card">
+          <div class="specialty-card__icon">🍪</div>
+          <h3>Decorated Cookies</h3>
+          <p>Custom royal icing cookies, perfect as party favours, gifts, or a beautiful addition to your dessert table.</p>
+        </div>
+
+        <div class="specialty-card">
+          <div class="specialty-card__icon">🎮</div>
+          <h3>Character & Themed</h3>
+          <p>Licensed themes and beloved characters brought to life in fondant — Roblox, Fortnite, Hot Wheels, Spider-Man and more.</p>
+        </div>
+
+        <div class="specialty-card">
+          <div class="specialty-card__icon">✨</div>
+          <h3>Custom Creations</h3>
+          <p>Have a vision? We'll bring it to life. Every cake starts as a conversation about what makes your moment special.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process">
+    <div class="container">
+      <span class="section-label">How it Works</span>
+      <h2 class="section-title">Your Cake, <em>Your Way</em></h2>
+      <div class="process__steps">
+        <div class="process__step">
+          <div class="process__num">01</div>
+          <h3>Get in Touch</h3>
+          <p>WhatsApp or call us with your date, theme, and cake size. The earlier the better — we book up fast!</p>
+        </div>
+        <div class="process__line"></div>
+        <div class="process__step">
+          <div class="process__num">02</div>
+          <h3>Design Together</h3>
+          <p>We'll chat through design ideas, flavour options, and any inspiration images you love.</p>
+        </div>
+        <div class="process__line"></div>
+        <div class="process__step">
+          <div class="process__num">03</div>
+          <h3>Confirm & Deposit</h3>
+          <p>Once design is confirmed, a deposit secures your booking date.</p>
+        </div>
+        <div class="process__line"></div>
+        <div class="process__step">
+          <div class="process__num">04</div>
+          <h3>Celebrate!</h3>
+          <p>Collect your cake and delight your guests with a creation made just for your special day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__deco"></div>
+    <div class="container contact__grid">
+      <div class="contact__info">
+        <span class="section-label">Get in Touch</span>
+        <h2 class="section-title">Order Your <em>Dream Cake</em></h2>
+        <p>Ready to start planning? Reach out and let's create something magical together. We're based in Springs, Gauteng and love hearing about your celebration.</p>
+
+        <div class="contact__details">
+          <div class="contact__item">
+            <span class="contact__icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <p>2 Christopher Rd, Selection Park<br>Springs, 1559</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <span class="contact__icon">📱</span>
+            <div>
+              <strong>WhatsApp / Call</strong>
+              <a href="tel:0834378182">083 437 8182</a>
+            </div>
+          </div>
+          <div class="contact__item">
+            <span class="contact__icon">📸</span>
+            <div>
+              <strong>Instagram</strong>
+              <a href="https://instagram.com/sugarbug00" target="_blank">@sugarbug00</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://wa.me/27834378182?text=Hi%20Juanita!%20I'd%20love%20to%20order%20a%20cake%20from%20SugarBug%20Cakery." target="_blank" class="btn btn--whatsapp">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+
+      <div class="contact__form-wrap">
+        <form class="contact__form" id="orderForm">
+          <h3>Request a Quote</h3>
+          <div class="form__group">
+            <label>Your Name</label>
+            <input type="text" placeholder="e.g. Sarah Mokoena" required />
+          </div>
+          <div class="form__group">
+            <label>Phone / WhatsApp</label>
+            <input type="tel" placeholder="e.g. 082 123 4567" required />
+          </div>
+          <div class="form__group">
+            <label>Occasion</label>
+            <select>
+              <option value="">Select occasion...</option>
+              <option>Birthday Cake</option>
+              <option>Baby Shower Cake</option>
+              <option>Wedding Cake</option>
+              <option>Decorated Cookies</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label>Event Date</label>
+            <input type="date" required />
+          </div>
+          <div class="form__group">
+            <label>Tell us about your cake</label>
+            <textarea placeholder="Theme, colours, number of tiers, number of guests, any inspiration..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Enquiry</button>
+          <p class="form__note">We'll respond via WhatsApp within 24 hours.</p>
+        </form>
+        <div class="form__success" id="formSuccess">
+          <div class="form__success-icon">🎂</div>
+          <h3>Thank you!</h3>
+          <p>Your enquiry has been sent. Juanita will be in touch shortly on WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__bug">🐞</span>
+        <div>
+          <strong>SugarBug Cakery</strong>
+          <em>Cakes by Juanita</em>
+        </div>
+      </div>
+      <div class="footer__links">
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#specialties">Specialties</a>
+        <a href="#contact">Order</a>
+      </div>
+      <div class="footer__social">
+        <a href="https://instagram.com/sugarbug00" target="_blank" title="Instagram">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        </a>
+        <a href="https://wa.me/27834378182" target="_blank" title="WhatsApp">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>© 2025 SugarBug Cakery · Springs, Gauteng · 083 437 8182</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
